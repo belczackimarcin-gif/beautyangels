@@ -1,7 +1,7 @@
 (()=>{
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
  const track=document.querySelector('.frames'), caption=document.querySelector('.controls span');
- const labels=['EpilStar, rocznik 2025','Gabinet w Kętrzynie','Wizualizacja gabinetu · AI','Julia, wirtualna ambasadorka · AI'];
+ const labels=['Głowica EpilStar · AI','Gabinet w Kętrzynie · AI','Wizualizacja gabinetu · AI','Julia, wirtualna ambasadorka · AI'];
  let current=0;
  track.onscroll=()=>{
  const index=Math.round(track.scrollLeft/track.clientWidth);
